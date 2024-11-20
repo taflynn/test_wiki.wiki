@@ -1,8 +1,6 @@
-# Test RSE Wiki
-
 Welcome to the test case for a Research Software Engineer (RSE) wiki
 
-## Overview
+# Overview
 
 This wiki is broken down into several main sections:
 
