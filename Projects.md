@@ -2,7 +2,7 @@
 Listed here are individual RSE projects worked on by the RSE team, both past and present.
 
 # Current Projects
-* ...
+* [Project Template](https://github.com/taflynn/test_wiki/wiki/Project-Template) - this gives a proposed template page for an RSE project
 
 # Past Projects
 * [Benchmarking OpenMP offloading](https://github.com/taflynn/test_wiki/wiki/OpenMP-Offloading) - an example wiki page for an imaginary past project
